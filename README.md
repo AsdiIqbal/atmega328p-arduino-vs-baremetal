@@ -472,58 +472,6 @@ Record the results in:
 
 ---
 
-# Project Structure
-
-```text
-.
-├── arduino/
-│   └── benchmark.ino
-│
-├── bare-metal/
-│   ├── main.c
-│   └── Makefile
-│
-├── benchmark/
-│   ├── results.md
-│   └── methodology.md
-│
-├── docs/
-│   └── experiment-setup.png
-│
-├── LICENSE
-└── README.md
-```
-
----
-
-# What This Experiment Demonstrates
-
-This experiment is not simply:
-
-```text
-Arduino vs C
-```
-
-It is primarily:
-
-```text
-Higher-level framework
-          vs
-Direct hardware control
-```
-
-C++ itself does not inherently make the MCU slower.
-
-For example, C++ can perform the same direct register operation:
-
-```cpp
-PORTB |= (1 << PB5);
-```
-
-The interesting comparison is therefore the **abstraction layer and the implementation behind the API**.
-
----
-
 # When Does Bare Metal Make Sense?
 
 Arduino is extremely useful when:
