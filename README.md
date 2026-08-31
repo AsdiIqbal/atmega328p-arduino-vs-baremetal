@@ -466,10 +466,6 @@ The important sections are:
 
 For the Arduino build, use the memory report shown after compilation.
 
-Record the results in:
-
-[`benchmark/results.md`](benchmark/results.md)
-
 ---
 
 # When Does Bare Metal Make Sense?
@@ -530,8 +526,6 @@ The goal of this project is to make that difference visible at the firmware leve
 
 ## Documentation
 
-* [Benchmark methodology](benchmark/methodology.md)
-* [Benchmark results](benchmark/results.md)
 * [Arduino implementation](arduino/benchmark.ino)
 * [Bare-metal implementation](bare-metal/main.c)
 
@@ -555,8 +549,3 @@ The important part is to document the conditions under which the measurements we
 
 ---
 
-## License
-
-This project is released under the MIT License.
-
-See [`LICENSE`](LICENSE) for details.
